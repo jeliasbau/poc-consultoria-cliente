@@ -113,6 +113,8 @@ La validacion de la entrega sigue tambien permisos: puede validar el peticionari
 
 Los roles son hipotesis descriptivas, no un modelo de permisos final aprobado. Los permisos para validar y aprobar son especificos y distintos entre si; la asignacion de usuarios a servicios o roles sigue pendiente.
 
+La primera matriz conceptual para el recorte B se documenta en [borrador inicial de roles y permisos](roles-permisos-iniciales.md). Separa las capacidades candidatas del rol de su ambito de acceso y mantiene abiertas las reglas de asignacion y aprobacion.
+
 ## 6. Principios y limites importantes
 
 - Una cuenta compartida no implica que todos deban ver toda la informacion.
@@ -320,6 +322,8 @@ El diseno conceptual de las pantallas para este recorte se documenta en [pantall
 
 - Este `spec.md` es el documento central de discovery: conserva el contexto del proyecto, observaciones, hipotesis, vocabulario de negocio, decisiones aprobadas, preguntas abiertas y enlaces a los flujos detallados. Su contenido no se considera automaticamente un conjunto de requisitos aprobados.
 - Cada flujo de negocio relevante puede tener un documento propio con su descripcion y diagrama. El documento se enlaza desde este spec, que mantiene el resumen y el contexto transversal sin duplicar todo el detalle.
+- La recomendacion de arquitectura aprobada para iniciar el MVP local se documenta en [proceso de decision del stack](decision-stack-inicial.md); no autoriza despliegue ni uso de datos reales.
+- La implementacion local aprobada y sus limites se describen en el [plan del MVP local](plan-implementacion-mvp-local.md); la aprobacion no cubre frontend, identidad productiva ni alojamiento.
 - No hace falta crear un archivo por cada idea o caso menor. Cuando haya suficientes flujos para justificarlo, se pueden organizar en una estructura de carpetas y distinguir con claridad los documentos de discovery de las especificaciones de producto validadas.
 - Mantener una fuente de verdad por tema y marcar el estado de madurez de cada definicion para no convertir hipotesis en decisiones por accidente.
 
